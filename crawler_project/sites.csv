@@ -1,0 +1,11 @@
+site_name,base_url,rss_url,sitemap_url,category_pages
+HotNews,[hotnews.ro,https](https://www.hotnews.ro,https://www.hotnews.ro/rss)
+Digi24,[digi24.ro,,https](https://www.digi24.ro,,https://www.digi24.ro/sitemap.xml,https://www.digi24.ro/stiri)
+Mediafax,[mediafax.ro,https](https://www.mediafax.ro,https://www.mediafax.ro/rss)
+Adevarul,[adevarul.ro,https](https://adevarul.ro,https://adevarul.ro/rss.xml)
+Libertatea,[libertatea.ro,,,https](https://www.libertatea.ro,,,https://www.libertatea.ro/stiri)
+ProTV,[stirileprotv.ro,https](https://stirileprotv.ro,https://stirileprotv.ro/rss)
+Ziare,[ziare.com,https](https://www.ziare.com,https://www.ziare.com/rss/)
+G4Media,[g4media.ro,https](https://www.g4media.ro,https://www.g4media.ro/feed)
+DCNews,[dcnews.ro,https](https://www.dcnews.ro,https://www.dcnews.ro/rss/)
+Antena3,[antena3.ro,,,https](https://www.antena3.ro,,,https://www.antena3.ro/actualitate)
